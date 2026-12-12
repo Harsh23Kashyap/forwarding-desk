@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_bytes": true,
+  "programs": 7056,
+  "scope": "Fresh complete finite-model execution to a new output; not physical hardware"
+}

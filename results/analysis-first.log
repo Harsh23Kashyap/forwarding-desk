@@ -1,0 +1,27 @@
+{
+  "scope": "Finite lock-free data-independent two-thread load/store model; not physical hardware or full predictive-race-analysis validation.",
+  "programs": 7056,
+  "machine_states": 428824,
+  "candidate_graphs": 220666,
+  "operational_graphs": 33902,
+  "models": {
+    "literal": {
+      "accepted_graphs": 33844,
+      "false_rejects": 58,
+      "false_accepts": 0,
+      "mismatch_programs": 46
+    },
+    "external": {
+      "accepted_graphs": 33902,
+      "false_rejects": 0,
+      "false_accepts": 0,
+      "mismatch_programs": 0
+    },
+    "sc": {
+      "accepted_graphs": 32850,
+      "false_rejects": 1052,
+      "false_accepts": 0,
+      "mismatch_programs": 598
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "programs": 7056,
+  "operational_graphs_independently_reconstructed": 33902,
+  "candidate_graphs_independently_checked": 220666,
+  "operational_certificates_replayed": 58,
+  "machine_state_count_independent": false,
+  "method": "Independent total memory-order enumeration, DFS cycle checks and explicit action replay; no primary-code imports"
+}

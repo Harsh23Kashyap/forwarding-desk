@@ -1,0 +1,188 @@
+{
+  "scope": "Finite lock-free data-independent two-thread load/store model; not physical hardware or full predictive-race-analysis validation.",
+  "programs": 7056,
+  "machine_states": 428824,
+  "candidate_graphs": 220666,
+  "operational_graphs": 33902,
+  "models": {
+    "literal": {
+      "accepted_graphs": 33844,
+      "false_rejects": 58,
+      "false_accepts": 0,
+      "mismatch_programs": 46
+    },
+    "external": {
+      "accepted_graphs": 33902,
+      "false_rejects": 0,
+      "false_accepts": 0,
+      "mismatch_programs": 0
+    },
+    "sc": {
+      "accepted_graphs": 32850,
+      "false_rejects": 1052,
+      "false_accepts": 0,
+      "mismatch_programs": 598
+    }
+  },
+  "first_literal_mismatch": {
+    "id": "program-1332",
+    "threads": [
+      [
+        "Wx",
+        "Wy"
+      ],
+      [
+        "Wy",
+        "Ry",
+        "Rx"
+      ]
+    ],
+    "events": [
+      {
+        "id": 0,
+        "thread": 0,
+        "position": 0,
+        "kind": "W",
+        "location": 0
+      },
+      {
+        "id": 1,
+        "thread": 0,
+        "position": 1,
+        "kind": "W",
+        "location": 1
+      },
+      {
+        "id": 2,
+        "thread": 1,
+        "position": 0,
+        "kind": "W",
+        "location": 1
+      },
+      {
+        "id": 3,
+        "thread": 1,
+        "position": 1,
+        "kind": "R",
+        "location": 1
+      },
+      {
+        "id": 4,
+        "thread": 1,
+        "position": 2,
+        "kind": "R",
+        "location": 0
+      }
+    ],
+    "machine_states": 54,
+    "candidate_graphs": 12,
+    "graph_sets": {
+      "literal": [
+        "[[1,0],[0],[2,1]]",
+        "[[2,-1],[0],[2,1]]",
+        "[[2,0],[0],[1,2]]",
+        "[[2,0],[0],[2,1]]"
+      ],
+      "external": [
+        "[[1,0],[0],[2,1]]",
+        "[[2,-1],[0],[1,2]]",
+        "[[2,-1],[0],[2,1]]",
+        "[[2,0],[0],[1,2]]",
+        "[[2,0],[0],[2,1]]"
+      ],
+      "sc": [
+        "[[1,0],[0],[2,1]]",
+        "[[2,-1],[0],[2,1]]",
+        "[[2,0],[0],[1,2]]",
+        "[[2,0],[0],[2,1]]"
+      ],
+      "operational": [
+        "[[1,0],[0],[2,1]]",
+        "[[2,-1],[0],[1,2]]",
+        "[[2,-1],[0],[2,1]]",
+        "[[2,0],[0],[1,2]]",
+        "[[2,0],[0],[2,1]]"
+      ]
+    },
+    "comparisons": {
+      "literal": {
+        "false_rejects": 1,
+        "false_accepts": 0,
+        "matches": false
+      },
+      "external": {
+        "false_rejects": 0,
+        "false_accepts": 0,
+        "matches": true
+      },
+      "sc": {
+        "false_rejects": 1,
+        "false_accepts": 0,
+        "matches": false
+      }
+    },
+    "literal_rejection_witnesses": [
+      {
+        "graph": [
+          [
+            2,
+            -1
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "actions": [
+          {
+            "action": "issue_write",
+            "thread": 0,
+            "event": 0
+          },
+          {
+            "action": "issue_write",
+            "thread": 0,
+            "event": 1
+          },
+          {
+            "action": "issue_write",
+            "thread": 1,
+            "event": 2
+          },
+          {
+            "action": "read",
+            "thread": 1,
+            "event": 3,
+            "source": 2,
+            "from_buffer": true
+          },
+          {
+            "action": "read",
+            "thread": 1,
+            "event": 4,
+            "source": -1,
+            "from_buffer": false
+          },
+          {
+            "action": "flush",
+            "thread": 0,
+            "event": 0
+          },
+          {
+            "action": "flush",
+            "thread": 0,
+            "event": 1
+          },
+          {
+            "action": "flush",
+            "thread": 1,
+            "event": 2
+          }
+        ]
+      }
+    ]
+  }
+}
