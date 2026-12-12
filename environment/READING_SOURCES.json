@@ -1,0 +1,25 @@
+{
+  "paper_pages": 44,
+  "paper_layout_lines": 2333,
+  "paper_read_to_EOF": true,
+  "supporting_paper_pages": 17,
+  "supporting_layout_lines": 796,
+  "supporting_read_to_EOF": true,
+  "rendered_equation_pages_viewed": [
+    15,
+    16,
+    43
+  ],
+  "sources": [
+    {
+      "filename": "soundness.pdf",
+      "url": "https://web.cs.ucla.edu/~palsberg/paper/oopsla25.pdf",
+      "sha256": "e31be7b047e55de5c212e2f78d8909bab48adbfd0cdd2fcb30e5bd3b7eeb787e"
+    },
+    {
+      "filename": "x86tso.pdf",
+      "url": "https://www.cl.cam.ac.uk/~pes20/weakmemory/x86tso-paper.tphols.pdf",
+      "sha256": "ab396610d5365b5c726f1871bb18e0442f77fdd7bf52850cbf911cf2472fcb78"
+    }
+  ]
+}
