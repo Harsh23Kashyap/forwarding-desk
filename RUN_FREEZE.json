@@ -1,0 +1,12 @@
+{
+  ".gitignore": "7bc3806c1fb7301b534d6740bad59e4709615c4778abf87837909f00c0d7cecc",
+  "PAPER_NOTES.md": "085581f6154c20d0cf92c8c362fa5f4d9f51e27b8cdba6922d2b6e7053b351f8",
+  "data/programs.json": "a9e95904c63c223e1641193856c7b7648c31a47974b1f052fc07bf65142c7159",
+  "environment/READING_SOURCES.json": "54d286bf9b4c567f1fafd4696122a2e7dfe44926af80b2a2b7234c02fdc3e64d",
+  "study/PROTOCOL.md": "43b7208933c595fcb6650c96fa7325984a4d4de251e1b986596fd64f4b7934e9",
+  "study/analyze.py": "d3a141ce6ef7b3e9ac9bfb7faa229b49527795aa6bdccec5255c059277fb6d10",
+  "study/controls.py": "f85cd0983c48f257d34543fddd79949ac7a542c22d9fcc7c57218fa6056839d0",
+  "study/engine.py": "06591579dc2c24b41cd0b2200d9357d0bbe4e3c749bc49cb1be1ac3e21bee442",
+  "study/run.py": "87c5d26c31ff5cce5894706255577af849c9c7401722457ac7054dd0d6203c31",
+  "results/controls.json": "446a88c32ef9e7a9b9a7de4dcbc96480a1552f89093b6801b33f265397a3d146"
+}

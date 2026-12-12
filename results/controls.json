@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "own_buffer_forwarding": true,
+  "store_buffering_allowed": true,
+  "SC_store_buffering_forbidden": true,
+  "read_read_order_preserved": true,
+  "scope": "Declared semantic controls only"
+}
